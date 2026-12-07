@@ -215,8 +215,6 @@ The game's own "Defaults" button can reset only the page you are on.
  - In combat, the AP icon cannot be shown, hidden or moved (Blizzard
    restriction on clickable item buttons). If you run out of AP items during
    combat, the icon fades out and is updated when combat ends.
- - Not included from TotalAP: "ignore spec", state icons, relic
-   recommendations, key bindings and Masque skinning.
 
 
 -------------------------------------------------------------------------------

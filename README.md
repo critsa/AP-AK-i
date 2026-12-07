@@ -4,8 +4,6 @@ Artifact Power, Artifact Knowledge and specialisation switching in one compact b
 
 Everything is set from an in-game options panel.
 
-> **Version 1.0.3**
-
 ## What it does
 
 - One row (or column) per specialisation, with its progress to the next artifact trait.
@@ -134,7 +132,6 @@ All changes apply at once; layout changes made in combat apply when it ends. The
 ## Limits
 
 - In combat the AP icon cannot be shown, hidden or moved (a game restriction). If your AP items run out during combat, the icon fades and updates afterwards.
-- Not taken from TotalAP: "ignore spec", state icons, relic recommendations, key bindings and Masque skins.
 
 ## Support
 
