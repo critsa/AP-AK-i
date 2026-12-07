@@ -1,6 +1,6 @@
 # AP-AK-i
 
-Artifact Power, Artifact Knowledge and specialisation switching in one compact bar, for **World of Warcraft: Legion 7.3.5**.
+An Artifact Power addon for **World of Warcraft: Legion 7.3.5** (WoW Legion): Artifact Power, Artifact Knowledge and specialisation switching in one compact bar.
 
 Everything is set from an in-game options panel.
 
