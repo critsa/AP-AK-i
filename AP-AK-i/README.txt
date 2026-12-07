@@ -222,7 +222,7 @@ The game's own "Defaults" button can reset only the page you are on.
 -------------------------------------------------------------------------------
  CREDITS AND LICENCE
 -------------------------------------------------------------------------------
- The idea comes from TotalAP by Cakechart: thank you.
+ The idea comes from TotalAP by RDW (Cakechart): thank you.
  https://www.curseforge.com/wow/addons/totalap
  The AP item database,
  artifact list, number formats and parts of the calculations come from

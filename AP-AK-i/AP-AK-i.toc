@@ -4,7 +4,7 @@
 ## Version: 1.0.3
 ## Author: ChrisTs
 ## SavedVariables: APAKiDB
-## X-License: GPL3 (contains data and code derived from TotalAP by Cakechart, GPL3)
+## X-License: GPL3 (contains data and code derived from TotalAP by RDW (Cakechart), GPL3)
 
 Libs\LibStub\LibStub.lua
 Libs\LibButtonGlow-1.0\LibButtonGlow-1.0.lua

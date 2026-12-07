@@ -143,6 +143,6 @@ AP-AK-i is free. If you enjoy it and would like to leave a tip, you can do so on
 
 ## Credits and licence
 
-The idea comes from [**TotalAP**](https://www.curseforge.com/wow/addons/totalap) by Cakechart: thank you. The AP item database, artifact list, number formats and parts of the calculations come from TotalAP, which is licensed under the GNU GPL v3; AP-AK-i is therefore distributed under the **GNU GPL v3** (see [LICENSE](LICENSE)).
+The idea comes from [**TotalAP**](https://www.curseforge.com/wow/addons/totalap) by RDW (Cakechart): thank you. The AP item database, artifact list, number formats and parts of the calculations come from TotalAP, which is licensed under the GNU GPL v3; AP-AK-i is therefore distributed under the **GNU GPL v3** (see [LICENSE](LICENSE)).
 
 Includes **LibStub** and **LibButtonGlow-1.0** (© Hendrik "nevcairiel" Leppkes, licence in the file).
